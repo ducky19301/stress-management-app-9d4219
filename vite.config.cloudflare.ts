@@ -16,10 +16,15 @@ import tailwindcss from "@tailwindcss/vite";
 // counterpart, so `/_shell.html` 308s to `/_shell`, which the catch-all
 // rewrites to `/_shell.html` again — an infinite redirect loop
 // (softground.pages.dev, ERR_TOO_MANY_REDIRECTS, confirmed 2026-11-26).
-// Instead, `build:cloudflare` copies the shell to `index.html` (served for
-// `/`) and `404.html` (Pages' own fallback for every other route, which is
-// exactly the "rewrite 404s to the shell" TanStack Start's SPA docs ask
-// for). No `_redirects` file is written at all.
+// Instead, `build:cloudflare` copies the shell to `index.html` only, with
+// no `_redirects` file and NO top-level `404.html`. Per Cloudflare's
+// Serving Pages docs, when Pages cannot find a static asset or a custom
+// `404.html` it falls back to the root `index.html` and returns 200, which
+// lets the SPA handle deep links like `/today` with a clean status. A
+// top-level `404.html` disables that fallback: deep links still render the
+// shell but return HTTP 404 (the setup from 2026-11-27 to 2026-12-14).
+// Trade-off: a genuinely missing file also returns the shell with 200
+// instead of a 404; that is the documented SPA behavior.
 const config = defineConfig({
   resolve: { tsconfigPaths: true },
   plugins: [
