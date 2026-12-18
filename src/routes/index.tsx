@@ -37,7 +37,10 @@ function Home() {
     >
       <header className="mx-auto flex w-full max-w-content items-center justify-between gap-3 px-4 pt-[max(1.25rem,env(safe-area-inset-top))] pb-5 sm:px-6">
         <Logo />
-        <CrisisButton />
+        {/* Crisis button must stay clearly visible on the dusk plum: the
+            default plum outline is dark-on-dark here, so use a light pill
+            with dark text. */}
+        <CrisisButton className="border-transparent bg-[oklch(0.96_0.015_310)] font-semibold text-[oklch(0.3_0.07_308)] shadow-sm hover:bg-white hover:text-[oklch(0.3_0.07_308)] dark:border-transparent dark:bg-[oklch(0.96_0.015_310)] dark:hover:bg-white" />
       </header>
 
       <main className="mx-auto w-full max-w-content px-4 pb-16 sm:px-6">

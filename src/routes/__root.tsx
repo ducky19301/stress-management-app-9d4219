@@ -45,7 +45,7 @@ export const Route = createRootRoute({
       },
       {
         name: "theme-color",
-        content: "#f1ecf7",
+        content: "#46304f",
       },
       {
         name: "theme-color",
@@ -75,7 +75,10 @@ export const Route = createRootRoute({
 
 function RootDocument({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    // Inline dusk-plum shell background: every route here is the dusk
+    // landing (or a stub pointing to it), so paint plum before CSS/JS
+    // loads instead of flashing the light cream theme.
+    <html lang="en" style={{ backgroundColor: "oklch(0.35 0.065 308)" }}>
       <head>
         <HeadContent />
         {/* Apply the stored night-mode preference before first paint so the
@@ -86,7 +89,10 @@ function RootDocument({ children }: { children: React.ReactNode }) {
           }}
         />
       </head>
-      <body className="grain">
+      <body
+        className="grain"
+        style={{ backgroundColor: "oklch(0.35 0.065 308)" }}
+      >
         <TooltipProvider>{children}</TooltipProvider>
         <Toaster />
         <Scripts />
