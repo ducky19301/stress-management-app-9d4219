@@ -163,7 +163,7 @@ function Circles() {
                   onBack={() => void navigate({ search: {} })}
                 />
               ) : (
-                <div className="hidden flex-col items-center justify-center gap-4 rounded-[1.75rem] border border-dashed bg-card/50 p-12 text-center lg:flex">
+                <div className="hidden flex-col items-center justify-center gap-4 rounded-[1.25rem] border border-dashed bg-card/50 p-12 text-center lg:flex">
                   <ShieldCheck className="size-10 text-primary" />
                   <h2 className="text-2xl">Pick a circle to step inside</h2>
                   <p className="max-w-sm text-muted-foreground">
@@ -180,7 +180,7 @@ function Circles() {
               {directMatches.map((m) => (
                 <div
                   key={m.handle}
-                  className="flex flex-col gap-4 rounded-[1.75rem] border bg-card p-6"
+                  className="flex flex-col gap-4 rounded-[1.25rem] border bg-card p-6"
                 >
                   <Avatar
                     name={m.handle}
@@ -302,7 +302,7 @@ function ChatRoom({
   return (
     <section
       aria-label={name}
-      className="flex h-[70vh] min-h-[32rem] flex-col overflow-hidden rounded-[1.75rem] border bg-card"
+      className="flex h-[70vh] min-h-[32rem] flex-col overflow-hidden rounded-[1.25rem] border bg-card"
     >
       <header className="flex items-center gap-3 border-b p-4">
         <Button

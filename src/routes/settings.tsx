@@ -105,7 +105,7 @@ function Settings() {
           device only.
         </PageHeader>
 
-        <section className="flex flex-col gap-5 rounded-[1.75rem] border bg-card p-6">
+        <section className="flex flex-col gap-5 rounded-[1.25rem] border bg-card p-6">
           <h2 className="text-2xl">About you</h2>
           <div className="flex flex-col gap-2">
             <Label htmlFor="settings-name">What should we call you?</Label>
@@ -197,7 +197,7 @@ function Settings() {
           </div>
         </section>
 
-        <section className="mt-6 flex items-center justify-between gap-4 rounded-[1.75rem] border bg-card p-6">
+        <section className="mt-6 flex items-center justify-between gap-4 rounded-[1.25rem] border bg-card p-6">
           <div>
             <h2 className="flex items-center gap-2 text-2xl">
               <Moon className="size-5 text-primary" /> Night mode
@@ -213,7 +213,7 @@ function Settings() {
           />
         </section>
 
-        <section className="mt-6 flex flex-col gap-4 rounded-[1.75rem] border bg-card p-6">
+        <section className="mt-6 flex flex-col gap-4 rounded-[1.25rem] border bg-card p-6">
           <h2 className="text-2xl">Your data</h2>
           <p className="text-sm text-muted-foreground">
             Check-ins, journal entries, completed activities and circle posts

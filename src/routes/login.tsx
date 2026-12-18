@@ -48,7 +48,7 @@ function Login() {
           alt=""
           className="absolute inset-0 size-full object-cover"
         />
-        <div className="absolute inset-x-8 bottom-8 rounded-3xl bg-background/85 p-6 backdrop-blur">
+        <div className="absolute inset-x-8 bottom-8 rounded-[1.25rem] bg-background/85 p-6 backdrop-blur">
           <p className="font-display text-2xl">
             “The first place that felt like it was built for how I actually
             feel.”

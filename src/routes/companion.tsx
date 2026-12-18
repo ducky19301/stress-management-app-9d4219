@@ -310,7 +310,7 @@ function Companion() {
       <div className="mx-auto grid max-w-content gap-6 px-4 py-6 sm:px-8 md:py-10 xl:grid-cols-[1fr_20rem]">
         <section
           aria-label="Conversation"
-          className="flex h-[calc(100vh-9rem)] min-h-[34rem] flex-col overflow-hidden rounded-[1.75rem] border bg-card md:h-[calc(100vh-5rem)]"
+          className="flex h-[calc(100vh-9rem)] min-h-[34rem] flex-col overflow-hidden rounded-[1.25rem] border bg-card md:h-[calc(100vh-5rem)]"
         >
           <header className="relative flex items-center gap-4 overflow-hidden border-b p-4 sm:p-5">
             <div className="pointer-events-none absolute -top-16 -left-10 size-48 rounded-full bg-gold/25 blur-3xl" />
@@ -370,7 +370,7 @@ function Companion() {
                 )}
                 <div
                   className={cn(
-                    "max-w-[78%] rounded-3xl px-4 py-3 text-[15px] leading-relaxed",
+                    "max-w-[78%] rounded-[1.25rem] px-4 py-3 text-[15px] leading-relaxed",
                     m.isMe
                       ? "rounded-tr-md bg-primary text-primary-foreground"
                       : "rounded-tl-md bg-secondary",
@@ -389,7 +389,7 @@ function Companion() {
                   className="size-9"
                 />
                 <div
-                  className="flex items-center gap-1 rounded-3xl rounded-tl-md bg-secondary px-4 py-4"
+                  className="flex items-center gap-1 rounded-[1.25rem] rounded-tl-md bg-secondary px-4 py-4"
                   aria-label="Companion is typing"
                 >
                   {[0, 1, 2].map((i) => (

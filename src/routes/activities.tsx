@@ -154,7 +154,7 @@ function Activities() {
         </div>
 
         {list.length === 0 ? (
-          <div className="mt-8 rounded-[1.75rem] border border-dashed p-12 text-center text-muted-foreground">
+          <div className="mt-8 rounded-[1.25rem] border border-dashed p-12 text-center text-muted-foreground">
             Nothing matches all of those filters. Try “Anyone” or a different
             type.
           </div>
@@ -166,7 +166,7 @@ function Activities() {
                 type="button"
                 onClick={() => setOpen(a)}
                 className={cn(
-                  "group rise flex flex-col overflow-hidden rounded-[1.75rem] border bg-card text-left transition-all hover:-translate-y-1 hover:shadow-lg",
+                  "group rise flex flex-col overflow-hidden rounded-[1.25rem] border bg-card text-left transition-all hover:-translate-y-1 hover:shadow-lg",
                   a.image && i % 5 === 0 && "sm:col-span-2",
                 )}
                 style={{ animationDelay: `${i * 50}ms` }}
@@ -314,7 +314,7 @@ function ActivityDialog({
 
   return (
     <Dialog open={!!activity} onOpenChange={(o) => !o && onClose()}>
-      <DialogContent className="rounded-[1.75rem] sm:max-w-lg">
+      <DialogContent className="rounded-[1.25rem] sm:max-w-lg">
         {activity && (
           <>
             <DialogHeader>

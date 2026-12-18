@@ -18,7 +18,7 @@ export const Route = createRootRoute({
       },
       {
         name: "viewport",
-        content: "width=device-width, initial-scale=1",
+        content: "width=device-width, initial-scale=1, viewport-fit=cover",
       },
       {
         title: siteName,
@@ -45,11 +45,11 @@ export const Route = createRootRoute({
       },
       {
         name: "theme-color",
-        content: "#f6f4ec",
+        content: "#f1ecf7",
       },
       {
         name: "theme-color",
-        content: "#1f2a24",
+        content: "#241430",
         media: "(prefers-color-scheme: dark)",
       },
     ],
@@ -62,10 +62,11 @@ export const Route = createRootRoute({
       },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..700,0..100,0..1&family=Instrument+Sans:wght@400..700&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&family=Sora:wght@400..800&display=swap",
       },
       { rel: "manifest", href: "/manifest.webmanifest" },
-      { rel: "apple-touch-icon", href: "/icon-192.png" },
+      { rel: "apple-touch-icon", href: "/icon.svg" },
+      { rel: "icon", type: "image/svg+xml", href: "/icon.svg" },
     ],
   }),
   shellComponent: RootDocument,

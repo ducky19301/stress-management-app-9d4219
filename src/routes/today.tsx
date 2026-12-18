@@ -134,7 +134,7 @@ function Today() {
         {/* Mood check-in */}
         <section
           aria-labelledby="checkin"
-          className="rise rounded-[1.75rem] border bg-card p-6 [animation-delay:80ms] sm:p-8"
+          className="rise rounded-[1.25rem] border bg-card p-6 [animation-delay:80ms] sm:p-8"
         >
           <h2 id="checkin" className="text-2xl">
             Check in
@@ -181,7 +181,7 @@ function Today() {
 
         <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_1.2fr]">
           {/* Breathe */}
-          <section className="rise flex flex-col items-center justify-center rounded-[1.75rem] bg-primary p-8 text-primary-foreground [animation-delay:160ms]">
+          <section className="rise flex flex-col items-center justify-center rounded-[1.25rem] bg-primary p-8 text-primary-foreground [animation-delay:160ms]">
             <h2 className="mb-6 text-2xl">Reset in 60 seconds</h2>
             <BreathingOrb />
           </section>
@@ -257,7 +257,7 @@ function Today() {
 
         <div className="mt-6 grid gap-6 lg:grid-cols-3">
           {/* Journal */}
-          <section className="rounded-[1.75rem] border bg-card p-6 lg:col-span-2">
+          <section className="rounded-[1.25rem] border bg-card p-6 lg:col-span-2">
             <div className="flex items-center justify-between gap-2">
               <h2 className="text-2xl">Two-minute journal</h2>
               <button
@@ -327,7 +327,7 @@ function Today() {
           </section>
 
           {/* Week */}
-          <section className="flex flex-col rounded-[1.75rem] border bg-card p-6">
+          <section className="flex flex-col rounded-[1.25rem] border bg-card p-6">
             <h2 className="text-2xl">Your week</h2>
             <div
               className="mt-6 flex flex-1 items-end gap-2"
@@ -374,7 +374,7 @@ function Today() {
         </div>
 
         {/* Live */}
-        <section className="mt-6 rounded-[1.75rem] border bg-card p-6">
+        <section className="mt-6 rounded-[1.25rem] border bg-card p-6">
           <h2 className="flex items-center gap-2 text-2xl">
             <Radio className="size-5 text-accent" /> Live circles coming up
           </h2>

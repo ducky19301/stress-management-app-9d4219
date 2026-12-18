@@ -36,7 +36,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               to={to}
               className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-sidebar-foreground/75 transition-colors hover:bg-sidebar-accent hover:text-sidebar-foreground"
               activeProps={{
-                className: "bg-sidebar-accent !text-sidebar-foreground",
+                className: "bg-sidebar-accent !text-gold",
               }}
             >
               <Icon className="size-4" />
@@ -59,7 +59,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             to="/settings"
             className="flex items-center gap-3 rounded-xl p-2 transition-colors hover:bg-sidebar-accent"
           >
-            <Avatar name={profile.name} hue={40} />
+            <Avatar name={profile.name} hue={300} />
             <div className="min-w-0 flex-1 text-sm">
               <div className="truncate font-medium">{profile.name}</div>
               <div className="truncate text-muted-foreground">
@@ -71,7 +71,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       </aside>
 
-      <header className="sticky top-0 z-40 flex items-center justify-between border-b bg-background/85 px-4 py-3 backdrop-blur md:hidden">
+      <header className="sticky top-0 z-40 flex items-center justify-between border-b border-plum/15 bg-[color-mix(in_oklch,var(--background)_82%,var(--plum))] px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-3 backdrop-blur md:hidden">
         <Logo />
         <div className="flex items-center gap-2">
           <button
@@ -79,14 +79,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             onClick={toggleTheme}
             aria-label={dark ? "Switch to day mode" : "Switch to night mode"}
             aria-pressed={dark}
-            className="flex size-10 items-center justify-center rounded-full border bg-card text-foreground"
+            className="flex size-11 items-center justify-center rounded-xl border border-plum/20 bg-card text-foreground"
           >
             {dark ? <Sun className="size-4" /> : <Moon className="size-4" />}
           </button>
           <Link
             to="/settings"
             aria-label="Settings"
-            className="flex size-10 items-center justify-center rounded-full border bg-card text-foreground"
+            className="flex size-11 items-center justify-center rounded-xl border border-plum/20 bg-card text-foreground"
           >
             <Settings2 className="size-4" />
           </Link>
@@ -94,18 +94,23 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       </header>
 
-      <main className="pb-24 md:pb-0">{children}</main>
+      <main className="pb-[calc(5.5rem+env(safe-area-inset-bottom))] md:pb-0">
+        {children}
+      </main>
 
       <nav
         aria-label="Main"
-        className="fixed inset-x-3 bottom-3 z-40 flex justify-around rounded-2xl border bg-card/95 p-1.5 shadow-lg backdrop-blur md:hidden"
+        className="fixed inset-x-0 bottom-0 z-40 flex justify-around border-t border-plum/20 bg-[color-mix(in_oklch,var(--card)_88%,var(--plum))] px-2 pt-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))] shadow-[0_-12px_32px_-18px_color-mix(in_oklch,var(--plum)_65%,transparent)] backdrop-blur md:hidden"
       >
         {nav.map(({ to, label, icon: Icon }) => (
           <Link
             key={to}
             to={to}
-            className="flex flex-1 flex-col items-center gap-0.5 rounded-xl py-1.5 text-[11px] font-medium text-muted-foreground"
-            activeProps={{ className: "bg-secondary !text-foreground" }}
+            className="relative flex min-h-11 flex-1 flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 text-[11px] font-semibold text-muted-foreground"
+            activeProps={{
+              className:
+                "bg-plum/12 !text-plum after:absolute after:top-1 after:size-1.5 after:rounded-full after:bg-accent",
+            }}
           >
             <Icon className="size-5" />
             {label}
@@ -127,7 +132,7 @@ export function PageHeader({
 }) {
   return (
     <div className="rise flex flex-col gap-3 pb-8">
-      <span className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+      <span className="flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.22em] text-accent before:h-px before:w-8 before:bg-accent">
         {eyebrow}
       </span>
       <h1 className="text-4xl font-medium sm:text-5xl">{title}</h1>

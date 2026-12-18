@@ -53,7 +53,7 @@ function Resources() {
           <TabsContent value="therapy" className="mt-6 flex flex-col gap-6">
             <Link
               to="/companion"
-              className="group relative grid overflow-hidden rounded-[1.75rem] bg-primary text-primary-foreground md:grid-cols-[1fr_16rem]"
+              className="group relative grid overflow-hidden rounded-[1.25rem] bg-primary text-primary-foreground md:grid-cols-[1fr_16rem]"
             >
               <div className="p-7">
                 <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-gold">
@@ -77,7 +77,7 @@ function Resources() {
               />
             </Link>
 
-            <section className="rounded-[1.75rem] border bg-card p-6">
+            <section className="rounded-[1.25rem] border bg-card p-6">
               <h2 className="text-2xl">Find a real therapist near you</h2>
               <p className="mt-1 text-sm text-muted-foreground">
                 Sliding-scale, insurance-friendly and free options first.
@@ -168,7 +168,7 @@ function Resources() {
               </div>
             </section>
 
-            <section className="rounded-[1.75rem] bg-secondary p-6">
+            <section className="rounded-[1.25rem] bg-secondary p-6">
               <h2 className="text-2xl">Inner growth, daily</h2>
               <p className="mt-1 text-sm text-muted-foreground">
                 A few minutes of reflection counts as care, too. One prompt, a
@@ -234,7 +234,7 @@ function Resources() {
           </TabsContent>
 
           <TabsContent value="crisis" className="mt-6">
-            <div className="rounded-[1.75rem] bg-plum/10 p-6">
+            <div className="rounded-[1.25rem] bg-plum/10 p-6">
               <h2 className="text-2xl">
                 If you’re in danger or thinking about ending your life
               </h2>
