@@ -6,9 +6,9 @@ import { NotFoundPage } from "@/components/error-pages";
 
 import "../styles.css";
 
-const siteName = "Softground — a softer place to land when life gets heavy";
+const siteName = "Softground is now part of New Day";
 const siteDescription =
-  "Peer circles, free activities, books, therapy options and an always-free AI companion for stress in love, life and work.";
+  "Softground and New Day became one app. Everything Softground had lives in New Day now, and its dusk look is Evening mode.";
 
 export const Route = createRootRoute({
   head: () => ({
